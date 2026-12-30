@@ -1,0 +1,7 @@
+worktree:
+  sharedDirectories:
+    - node_modules
+    - .cache
+
+scripts:
+  setup: pnpm install

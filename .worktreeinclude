@@ -1,0 +1,3 @@
+# 仅写字面文件路径；切勿写入 node_modules 等大目录（逐文件复制会占满硬盘）
+.env
+.env.local
